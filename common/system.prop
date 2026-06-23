@@ -1,0 +1,3 @@
+# WebRTC Blocking Module System Properties
+webrtc.block.enabled=true
+webrtc.block.version=1.0

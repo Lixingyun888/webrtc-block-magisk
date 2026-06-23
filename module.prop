@@ -1,0 +1,6 @@
+id=webrtc_block_via
+name=WebRTC Block For VIA Browser
+version=1.0
+versionCode=1
+author=Lixingyun888
+description=Block WebRTC in VIA Browser to prevent IP leaks. Uses iptables rules to block STUN/TURN ports and DNS blocking for WebRTC services.
